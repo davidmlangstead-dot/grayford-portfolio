@@ -5,3 +5,22 @@
 @media(prefers-reduced-motion:no-preference){a,button{transition:background-color .18s,color .18s}.art-core{animation:float 8s ease-in-out infinite}@keyframes float{50%{transform:translate(-50%,-55%) rotate(-8deg)}}}
 .project-screenshot{display:block;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 16px 40px #15232c12}.project-screenshot img{display:block;width:100%;height:auto}.project-screenshot:hover{box-shadow:0 20px 45px #15232c20}
 
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  font-size: 12px;
+}
+
+.footer-social a:hover {
+  text-decoration: underline;
+}
+
