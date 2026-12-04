@@ -8,7 +8,23 @@ const arrow='<span aria-hidden="true">↗</span>';
 const navLinks=[['/','Home'],['/services/','Services'],['/work/','Work'],['/about/','About'],['/contact/','Contact me']];
 function brand(){return '<span class="brand-mark" aria-hidden="true"></span>grayford<span aria-hidden="true">.</span>'}
 function header(path){return `<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-row"><a class="brand" href="/" aria-label="Grayford home">${brand()}</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav class="nav" id="navigation" aria-label="Main navigation">${navLinks.map(([href,label])=>`<a href="${href}" ${href===path?'aria-current="page"':''} ${href==='/contact/'?'class="nav-contact"':''}>${label}${href==='/contact/'?' &nbsp; ↗':''}</a>`).join('')}</nav></div></header>`}
-function footer(){return `<footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="/" aria-label="Grayford home">${brand()}</a><p>Practical digital work. Personal attention.</p></div><div class="footer-bottom"><span>© ${new Date().getFullYear()} Grayford</span><div class="footer-links"><a href="/services/">Services</a><a href="/work/">Work</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact me ${arrow}</a></div></div></div></footer>`}
+function footer(){
+  return `<footer class="footer"><div class="wrap">
+    <div class="footer-top"><a class="brand" href="/" aria-label="Grayford home">${brand()}</a><p>Practical digital work. Personal attention.</p></div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/profile.php?id=61596592917751" target="_blank" rel="noopener noreferrer" aria-label="Grayford Websites on Facebook (opens in a new tab)"><strong aria-hidden="true">f</strong> Facebook ${arrow}</a>
+      <a href="https://www.linkedin.com/in/david-langstead-a5538642b" target="_blank" rel="noopener noreferrer" aria-label="David Langstead on LinkedIn (opens in a new tab)"><strong aria-hidden="true">in</strong> LinkedIn ${arrow}</a>
+      <a href="https://wa.me/447485275937" target="_blank" rel="noopener noreferrer" aria-label="Message Grayford Websites on WhatsApp (opens in a new tab)">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3l-1.3 4.7 4.9-1.3A9.5 9.5 0 1 0 12 2.5Z"/>
+          <path fill="currentColor" d="M8.4 7.2c.3-.2.6-.2.8-.2h.4c.2 0 .3.1.4.4l1 2.2c.1.2.1.4 0 .6l-.8 1c-.1.2-.2.3 0 .6a7.6 7.6 0 0 0 3.6 3.1c.3.1.4.1.6-.1l1-1.2c.2-.2.4-.2.6-.1l2.2 1.1c.3.1.5.2.5.4 0 .6-.3 1.5-.8 1.9-.5.4-1.2.6-1.8.5-3.8-.5-7.9-4.1-8.8-7.4-.3-1.1.2-2.3 1.1-2.8Z"/>
+        </svg>
+        WhatsApp ${arrow}
+      </a>
+    </div>
+    <div class="footer-bottom"><span>© ${new Date().getFullYear()} Grayford</span><div class="footer-links"><a href="/services/">Services</a><a href="/work/">Work</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact me ${arrow}</a></div></div>
+  </div></footer>`
+}
 function cta(){return `<section class="cta"><div class="wrap cta-inner"><div><div class="eyebrow">A good place to start</div><h2>What could work better<br>for your business?</h2><p>A new website, less admin, or a clearer way forward.</p></div><a class="button light" href="/contact/">Tell me about your project ${arrow}</a></div></section>`}
 function pageHero(kicker,title,intro){return `<section class="page-hero"><div class="wrap"><div class="eyebrow">${kicker}</div><h1>${title}</h1><p class="intro">${intro}</p></div></section>`}
 function projectPreview(){return `<a class="project-screenshot" href="https://essex-drainage-facilities.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View the Essex Drainage Facilities website (opens in a new tab)"><img src="/essex-drainage-preview.jpg" alt="Actual Essex Drainage Facilities homepage, with blue and red branding and drainage services across Essex, London and the Home Counties" width="1265" height="712" loading="lazy"></a>`}
